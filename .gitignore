@@ -1,0 +1,18 @@
+# Binaries
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build folders
+/build/
+/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store 
